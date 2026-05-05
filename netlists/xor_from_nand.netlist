@@ -1,0 +1,11 @@
+# XOR gate built entirely from NAND gates (classic NAND-only design)
+# Demonstrates NAND universality
+
+INPUT  A
+INPUT  B
+OUTPUT Y
+
+GATE n1  NAND  30  w1  A  B
+GATE n2  NAND  30  w2  A  w1
+GATE n3  NAND  30  w3  B  w1
+GATE n4  NAND  30  Y   w2 w3

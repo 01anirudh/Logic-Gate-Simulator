@@ -1,0 +1,11 @@
+# Sample: Half Adder
+# Inputs: A, B
+# Outputs: Sum, Carry
+
+INPUT  A
+INPUT  B
+OUTPUT Sum
+OUTPUT Carry
+
+GATE xor1  XOR  50  Sum    A  B
+GATE and1  AND  40  Carry  A  B
